@@ -5,7 +5,7 @@
 * Worked well 
 
 
-**Thoughts for next class*
+**Thoughts for next class**
 
 Add some more CSS (work hard)
 
